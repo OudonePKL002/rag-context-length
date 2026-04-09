@@ -1,0 +1,13 @@
+.DS_Store
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+*.pyc
+
+data/chunks/
+data/chunks_long/
+data/indexes/
+data/indexes_long/
+
+results_v2/figures/

@@ -1,0 +1,8 @@
+datasets
+faiss-cpu
+matplotlib
+numpy
+pandas
+requests
+sentence-transformers
+tqdm
